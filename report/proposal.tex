@@ -1,0 +1,77 @@
+\documentclass{article}
+
+% COMS 4776 Fall 2026 proposal. Category (1): understanding and analysis.
+% Handout limit: 2 pages, roughly 1/4 introduction, 1/2 related work,
+% 1/2 method, 1/4 references. preprint shows the author block.
+\usepackage[preprint]{neurips2026}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{microtype}
+
+\title{Adapting Weights versus Activations for Medical Question Answering}
+
+\author{%
+Yuting Liu \\
+Department of Computer Science \\
+Columbia University \\
+\texttt{yl5961@columbia.edu} \\
+\And
+Siddharth Grover \\
+Department of Computer Science \\
+Columbia University \\
+\texttt{sg4792@columbia.edu} \\
+}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+Medical question answering requires models to combine specialized knowledge with accurate interpretation of questions and competing answer choices. We propose a controlled comparison of two approaches to adapting a pretrained language model: Low-Rank Adaptation (LoRA), which learns low-rank updates to model weights, and activation steering, which modifies intermediate representations during inference without updating the backbone. Using a shared pretrained model and the MedMCQA benchmark \citep{pal2022medmcqa}, we will evaluate whether these approaches improve answer accuracy over the unmodified model and examine how their effectiveness changes with the amount of labelled training data. Our primary goal is to understand how weight updates and activation interventions differ in their ability to adapt a neural network to medical question answering. Yuting will lead the implementation and analysis of LoRA, while Siddharth will lead the implementation and analysis of activation steering.
+
+\section{Related work}
+\citet{hu2022lora} introduced LoRA, which adapts pretrained language models through low-rank weight updates while keeping the backbone frozen. Although LoRA achieved competitive downstream performance, \citet{biderman2024lora} identified limitations in task learning under standard low-rank configurations in programming and mathematics. These findings motivate our investigation of how adapter rank and training-data size affect medical answer accuracy and generalization. 
+
+Moreover, \citet{wu2024reft} introduced Representation Finetuning (ReFT), showing that learned interventions on frozen-model representations can provide parameter-efficient task adaptation. This motivates steering as an alternative to LoRA. We will implement a linear version of representation finetuning through additive steering, following the design in \citet{morgulis2026subliminal}.
+
+Separately, \citet{pezeshkpour2024order} demonstrated that multiple-choice predictions can be sensitive to answer-option ordering, highlighting a limitation of accuracy measured under a single ordering. Building on these studies, we evaluate both methods on MedMCQA and test whether improvements persist across answer-option permutations. Together, these analyses examine adaptation capacity, potential overfitting, and reliance on positional shortcuts, without treating positional robustness as proof of medical understanding.
+
+\citet{pal2022medmcqa} introduced MedMCQA, a dataset of medical entrance-examination questions spanning 21 medical subjects. Its multiple-choice format provides a common evaluation task for comparing LoRA and activation steering using the same pretrained backbone.
+
+\section{Method}
+\textbf{Task.}
+We will evaluate medical multiple-choice question answering on MedMCQA \citep{pal2022medmcqa}. Each input is a question with four answer options, and the objective is to select the correct option. LoRA and activation steering share one frozen Qwen2.5-3B-Instruct backbone, the same prompt template, and the unmodified checkpoint as the baseline. Both are trained with supervised cross-entropy on the correct answer labels, on the same nested subsets of the labelled data: 1\%, 5\%, 10\%, and 100\%. Every variant, including the baseline, selects an answer by comparing the conditional log-probabilities of the four option labels. Configurations are chosen on validation data, and final accuracy is reported on one shared held-out set.
+
+\textbf{Algorithms.}
+\begin{itemize}
+    \item LoRA trains low-rank adapters in selected attention projections,
+    \[
+        h = W_0x + \frac{\alpha}{r}BAx,
+    \]
+    where $W_0$ is the frozen weight, $A$ and $B$ are trainable, $r$ is the rank, and $\alpha$ controls scaling. We compare training and validation accuracy across ranks to measure overfitting.
+    \item Activation steering learns a shared direction $v\in\mathbb{R}^d$, a positive strength $a=\log(1+e^{\tilde a})$, and layer-window boundaries $(b,e)$:
+    \[
+        h_t^{(\ell)}\leftarrow h_t^{(\ell)}+a\,g_\ell(b,e)\frac{v}{\|v\|}.
+    \]
+    Here $d$ is the hidden dimension and $g_\ell$ is a soft gate over layers. The trained parameters are $\Phi=\{v,\tilde a,b,e\}$, and the update is applied at every token. After training we freeze $v$ and $(b,e)$, then replace $a$ with an inference strength chosen by validation accuracy, including zero. That strength stays fixed at test time.
+\end{itemize}
+
+\textbf{Comparison.}
+We will examine how accuracy changes as the labelled training dataset grows, using the same training subsets for both adaptation methods. At each subset size we report held-out accuracy for the unmodified model, LoRA, and steering. The LoRA-specific measurement is the rank sweep. The steering-specific measurement is the validation choice of inference strength. We also repeat the held-out evaluation under answer-option permutations.
+
+{
+% Compact references to retain the handout's two-page limit.
+\footnotesize
+\urlstyle{same}
+\setlength{\bibsep}{2pt}
+\bibliographystyle{plainnat}
+\bibliography{references}
+}
+
+\end{document}

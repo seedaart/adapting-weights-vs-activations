@@ -1,0 +1,10 @@
+% Course filename for the official NeurIPS 2026 style.
+% The class page distributes this file as neurips2026.sty. The package
+% itself is neurips_2026.sty from the NeurIPS 2026 author kit
+% (https://media.neurips.cc/Conferences/NeurIPS2026/Formatting_Instructions_For_NeurIPS_2026.zip).
+% Options such as preprint are forwarded unchanged.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{neurips2026}[2026/01/29 Filename alias for neurips_2026]
+\DeclareOption*{\PassOptionsToPackage{\CurrentOption}{neurips_2026}}
+\ProcessOptions\relax
+\RequirePackage{neurips_2026}
