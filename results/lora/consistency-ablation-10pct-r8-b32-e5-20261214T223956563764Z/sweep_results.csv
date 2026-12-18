@@ -1,0 +1,4 @@
+arm,run_dir,trainable_parameters,consistency_weight,best_epoch,validation_loss,validation_original_accuracy,validation_mean_accuracy,validation_all_four_correct,validation_same_option_consistency
+original-order,/workspace/lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,851968,0.0,2,1.1959824540640087,0.5078242050940569,0.4775262194106875,0.28433494256700514,0.4229232562010987
+shuffle-augmentation,/workspace/lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,851968,0.0,4,1.6271686938155485,0.4951722989845181,0.49230064924255035,0.32845014150158147,0.5217246545696688
+shuffle-consistency,/workspace/lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,851968,0.1,5,1.707266652447145,0.5006658897952388,0.4926752122523722,0.33702347261528215,0.547278175461961

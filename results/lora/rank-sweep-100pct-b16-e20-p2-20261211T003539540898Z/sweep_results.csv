@@ -1,0 +1,3 @@
+subset_percent,training_examples,rank,alpha,trainable_parameters,epochs,train_batch_size,best_epoch,epochs_trained,patience,stop_reason,validation_accuracy,validation_loss,run_dir
+100,108685,8,16,851968,20,16,13,15,2,validation_accuracy_patience,0.6664735099337749,1.0494754210213162,/workspace/lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-8
+100,108685,16,32,1703936,20,16,14,16,2,validation_accuracy_patience,0.6677152317880795,1.0958568042477235,/workspace/lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16

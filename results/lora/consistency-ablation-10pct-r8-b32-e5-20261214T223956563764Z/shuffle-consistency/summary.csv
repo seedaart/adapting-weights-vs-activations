@@ -1,0 +1,2 @@
+arm,n,loss,original_accuracy,mean_accuracy,all_four_correct,same_option_consistency
+shuffle-consistency,2805,1.906829496713458,0.38894830659536545,0.3840463458110517,0.22032085561497325,0.46951871657754013

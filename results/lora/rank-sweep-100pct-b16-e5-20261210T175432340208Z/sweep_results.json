@@ -1,0 +1,41 @@
+[
+  {
+    "subset_percent": 100,
+    "training_examples": 108685,
+    "rank": 4,
+    "alpha": 8,
+    "trainable_parameters": 425984,
+    "epochs": 5,
+    "train_batch_size": 16,
+    "best_epoch": 5,
+    "validation_accuracy": 0.6088576158940397,
+    "validation_loss": 0.9933626894919289,
+    "run_dir": "/workspace/lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-4"
+  },
+  {
+    "subset_percent": 100,
+    "training_examples": 108685,
+    "rank": 8,
+    "alpha": 16,
+    "trainable_parameters": 851968,
+    "epochs": 5,
+    "train_batch_size": 16,
+    "best_epoch": 5,
+    "validation_accuracy": 0.634023178807947,
+    "validation_loss": 0.9773133536837748,
+    "run_dir": "/workspace/lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-8"
+  },
+  {
+    "subset_percent": 100,
+    "training_examples": 108685,
+    "rank": 16,
+    "alpha": 32,
+    "trainable_parameters": 1703936,
+    "epochs": 5,
+    "train_batch_size": 16,
+    "best_epoch": 5,
+    "validation_accuracy": 0.6402317880794702,
+    "validation_loss": 0.9493469642487583,
+    "run_dir": "/workspace/lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16"
+  }
+]

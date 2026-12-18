@@ -1,0 +1,50 @@
+{
+  "config": {
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "learning_rate": 0.0002,
+    "epochs": 20,
+    "pairs_per_batch": 16,
+    "eval_batch_size": 16,
+    "seed": 42,
+    "subset_percent": 10,
+    "consistency_weight": 0.1
+  },
+  "model": "meta-llama/Llama-3.2-1B",
+  "model_revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08",
+  "dtype": "torch.bfloat16",
+  "data_sha256": {
+    "train.pt": "2d5c1243fd4f0d9766a80631fe19e77de80d136ac25a84248bbbe18205d65333",
+    "train_augment.pt": "9b1c42958636b03106f63333b9c01a002ca301ed0129f79efffb30a8e3e15e9b",
+    "val.pt": "d3091ab8e253a359bf365a2ca970fef4f94eba960de21ce427d52aebac2cb855",
+    "test.pt": "86ecd08a3bf26e8e32730500641b363038748b677c1572e285366d55388b18ff"
+  },
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "torch_version": "2.14.1+cu132",
+  "transformers_version": "5.12.1",
+  "source_training_pairs": 10868,
+  "eligible_training_pairs": 10803,
+  "validation_questions": 12014,
+  "position_reference_pattern": "\\b(?:all|none|both|any|neither)\\s+of\\s+(?:the\\s+)?(?:above|below|preceding|following)\\b|\\b(?:the\\s+)?(?:first|second|third|fourth|last)\\s+(?:two\\s+)?(?:options?|choices?|answers?)\\b|\\b(?:options?|choices?)\\s*\\(?[A-D]\\)?(?=\\W|$)|\\b[A-D]\\s*(?:and|or|&|\\+)\\s*[A-D]\\b|^\\s*\\(?[A-D]\\)?\\s*[,/]\\s*\\(?[A-D]\\)?\\s*$",
+  "eval_rotations": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "arm": "original-order",
+  "run_dir": "/workspace/lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order",
+  "trainable_parameters": 851968,
+  "consistency_weight": 0.0,
+  "best_epoch": 2,
+  "validation_loss": 1.199827496176336,
+  "validation_original_accuracy": 0.5053271183619111,
+  "validation_mean_accuracy": 0.47675628433494255,
+  "validation_all_four_correct": 0.28325287164974194,
+  "validation_same_option_consistency": 0.42284001997669385
+}

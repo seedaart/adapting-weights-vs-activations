@@ -1,0 +1,34 @@
+[
+  {
+    "subset_percent": 100,
+    "training_examples": 108685,
+    "rank": 8,
+    "alpha": 16,
+    "trainable_parameters": 851968,
+    "epochs": 20,
+    "train_batch_size": 16,
+    "best_epoch": 13,
+    "epochs_trained": 15,
+    "patience": 2,
+    "stop_reason": "validation_accuracy_patience",
+    "validation_accuracy": 0.6664735099337749,
+    "validation_loss": 1.0494754210213162,
+    "run_dir": "/workspace/lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-8"
+  },
+  {
+    "subset_percent": 100,
+    "training_examples": 108685,
+    "rank": 16,
+    "alpha": 32,
+    "trainable_parameters": 1703936,
+    "epochs": 20,
+    "train_batch_size": 16,
+    "best_epoch": 14,
+    "epochs_trained": 16,
+    "patience": 2,
+    "stop_reason": "validation_accuracy_patience",
+    "validation_accuracy": 0.6677152317880795,
+    "validation_loss": 1.0958568042477235,
+    "run_dir": "/workspace/lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16"
+  }
+]

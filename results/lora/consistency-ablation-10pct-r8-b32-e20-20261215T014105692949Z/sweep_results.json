@@ -1,0 +1,38 @@
+[
+  {
+    "arm": "original-order",
+    "run_dir": "/workspace/lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order",
+    "trainable_parameters": 851968,
+    "consistency_weight": 0.0,
+    "best_epoch": 2,
+    "validation_loss": 1.199827496176336,
+    "validation_original_accuracy": 0.5053271183619111,
+    "validation_mean_accuracy": 0.47675628433494255,
+    "validation_all_four_correct": 0.28325287164974194,
+    "validation_same_option_consistency": 0.42284001997669385
+  },
+  {
+    "arm": "shuffle-augmentation",
+    "run_dir": "/workspace/lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation",
+    "trainable_parameters": 851968,
+    "consistency_weight": 0.0,
+    "best_epoch": 18,
+    "validation_loss": 2.943274838209589,
+    "validation_original_accuracy": 0.49775262194106873,
+    "validation_mean_accuracy": 0.4960670883968703,
+    "validation_all_four_correct": 0.34767770933910436,
+    "validation_same_option_consistency": 0.5672548693191277
+  },
+  {
+    "arm": "shuffle-consistency",
+    "run_dir": "/workspace/lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency",
+    "trainable_parameters": 851968,
+    "consistency_weight": 0.1,
+    "best_epoch": 19,
+    "validation_loss": 3.064746727775928,
+    "validation_original_accuracy": 0.49625436990178123,
+    "validation_mean_accuracy": 0.4944439820209755,
+    "validation_all_four_correct": 0.3486765440319627,
+    "validation_same_option_consistency": 0.574246712169136
+  }
+]

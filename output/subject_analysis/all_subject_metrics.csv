@@ -1,0 +1,1198 @@
+run,subject,n,metric,percent
+baseline_llama32_1b,Medicine,185,correct_original,41.62162162162162
+baseline_llama32_1b,Medicine,185,correct_shuffled,41.62162162162162
+baseline_llama32_1b,Medicine,185,same_option,62.7027027027027
+baseline_llama32_1b,Ophthalmology,43,correct_original,32.55813953488372
+baseline_llama32_1b,Ophthalmology,43,correct_shuffled,32.55813953488372
+baseline_llama32_1b,Ophthalmology,43,same_option,51.16279069767442
+baseline_llama32_1b,Anatomy,147,correct_original,36.054421768707485
+baseline_llama32_1b,Anatomy,147,correct_shuffled,33.333333333333336
+baseline_llama32_1b,Anatomy,147,same_option,54.42176870748299
+baseline_llama32_1b,Pathology,259,correct_original,43.62934362934363
+baseline_llama32_1b,Pathology,259,correct_shuffled,37.06563706563706
+baseline_llama32_1b,Pathology,259,same_option,62.16216216216216
+baseline_llama32_1b,Physiology,133,correct_original,44.3609022556391
+baseline_llama32_1b,Physiology,133,correct_shuffled,39.097744360902254
+baseline_llama32_1b,Physiology,133,same_option,72.93233082706767
+baseline_llama32_1b,Dental,845,correct_original,32.89940828402367
+baseline_llama32_1b,Dental,845,correct_shuffled,33.6094674556213
+baseline_llama32_1b,Dental,845,same_option,57.396449704142015
+baseline_llama32_1b,Radiology,57,correct_original,36.8421052631579
+baseline_llama32_1b,Radiology,57,correct_shuffled,36.8421052631579
+baseline_llama32_1b,Radiology,57,same_option,57.89473684210526
+baseline_llama32_1b,Biochemistry,122,correct_original,50.0
+baseline_llama32_1b,Biochemistry,122,correct_shuffled,49.18032786885246
+baseline_llama32_1b,Biochemistry,122,same_option,64.75409836065573
+baseline_llama32_1b,Anaesthesia,24,correct_original,29.166666666666668
+baseline_llama32_1b,Anaesthesia,24,correct_shuffled,33.333333333333336
+baseline_llama32_1b,Anaesthesia,24,same_option,70.83333333333333
+baseline_llama32_1b,Gynaecology & Obstetrics,154,correct_original,31.16883116883117
+baseline_llama32_1b,Gynaecology & Obstetrics,154,correct_shuffled,39.61038961038961
+baseline_llama32_1b,Gynaecology & Obstetrics,154,same_option,61.03896103896104
+baseline_llama32_1b,Pharmacology,179,correct_original,39.66480446927374
+baseline_llama32_1b,Pharmacology,179,correct_shuffled,43.57541899441341
+baseline_llama32_1b,Pharmacology,179,same_option,62.01117318435754
+baseline_llama32_1b,Social & Preventive Medicine,91,correct_original,32.967032967032964
+baseline_llama32_1b,Social & Preventive Medicine,91,correct_shuffled,31.86813186813187
+baseline_llama32_1b,Social & Preventive Medicine,91,same_option,54.94505494505494
+baseline_llama32_1b,Pediatrics,133,correct_original,44.3609022556391
+baseline_llama32_1b,Pediatrics,133,correct_shuffled,40.6015037593985
+baseline_llama32_1b,Pediatrics,133,same_option,62.40601503759399
+baseline_llama32_1b,ENT,39,correct_original,53.84615384615385
+baseline_llama32_1b,ENT,39,correct_shuffled,38.46153846153846
+baseline_llama32_1b,ENT,39,same_option,64.1025641025641
+baseline_llama32_1b,Surgery,249,correct_original,37.75100401606426
+baseline_llama32_1b,Surgery,249,correct_shuffled,37.34939759036145
+baseline_llama32_1b,Surgery,249,same_option,59.437751004016064
+baseline_llama32_1b,Microbiology,74,correct_original,41.891891891891895
+baseline_llama32_1b,Microbiology,74,correct_shuffled,36.486486486486484
+baseline_llama32_1b,Microbiology,74,same_option,68.91891891891892
+baseline_llama32_1b,Forensic Medicine,44,correct_original,25.0
+baseline_llama32_1b,Forensic Medicine,44,correct_shuffled,29.545454545454547
+baseline_llama32_1b,Forensic Medicine,44,same_option,56.81818181818182
+baseline_llama32_1b,Psychiatry,10,correct_original,50.0
+baseline_llama32_1b,Psychiatry,10,correct_shuffled,30.0
+baseline_llama32_1b,Psychiatry,10,same_option,20.0
+baseline_llama32_1b,Skin,11,correct_original,45.45454545454545
+baseline_llama32_1b,Skin,11,correct_shuffled,27.272727272727273
+baseline_llama32_1b,Skin,11,same_option,81.81818181818181
+baseline_llama32_1b,Orthopaedics,15,correct_original,46.666666666666664
+baseline_llama32_1b,Orthopaedics,15,correct_shuffled,33.333333333333336
+baseline_llama32_1b,Orthopaedics,15,same_option,73.33333333333333
+baseline_llama32_1b,Unknown,2,correct_original,0.0
+baseline_llama32_1b,Unknown,2,correct_shuffled,0.0
+baseline_llama32_1b,Unknown,2,same_option,100.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Medicine,184,correct_0,38.04347826086956
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Medicine,184,mean_accuracy,39.266304347826086
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Medicine,184,all_four_correct,22.82608695652174
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Medicine,184,same_option_consistency,43.47826086956522
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Ophthalmology,43,correct_0,60.46511627906977
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Ophthalmology,43,mean_accuracy,47.093023255813954
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Ophthalmology,43,all_four_correct,25.58139534883721
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Ophthalmology,43,same_option_consistency,39.53488372093023
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Anatomy,143,correct_0,43.35664335664335
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Anatomy,143,mean_accuracy,37.23776223776224
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Anatomy,143,all_four_correct,16.083916083916083
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Anatomy,143,same_option_consistency,29.37062937062937
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Pathology,257,correct_0,43.190661478599225
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Pathology,257,mean_accuracy,42.509727626459146
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Pathology,257,all_four_correct,24.90272373540856
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Pathology,257,same_option_consistency,43.96887159533074
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Physiology,132,correct_0,47.72727272727273
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Physiology,132,mean_accuracy,40.90909090909091
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Physiology,132,all_four_correct,25.757575757575758
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Physiology,132,same_option_consistency,45.45454545454545
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Dental,845,correct_0,36.33136094674556
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Dental,845,mean_accuracy,33.19526627218935
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Dental,845,all_four_correct,12.42603550295858
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Dental,845,same_option_consistency,28.757396449704142
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Radiology,56,correct_0,41.07142857142857
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Radiology,56,mean_accuracy,35.714285714285715
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Radiology,56,all_four_correct,12.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Radiology,56,same_option_consistency,39.285714285714285
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Biochemistry,122,correct_0,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Biochemistry,122,mean_accuracy,46.721311475409834
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Biochemistry,122,all_four_correct,25.40983606557377
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Biochemistry,122,same_option_consistency,40.98360655737705
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Anaesthesia,24,correct_0,29.166666666666668
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Anaesthesia,24,mean_accuracy,35.416666666666664
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Anaesthesia,24,all_four_correct,20.833333333333332
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Anaesthesia,24,same_option_consistency,33.333333333333336
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Gynaecology & Obstetrics,154,correct_0,37.66233766233766
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Gynaecology & Obstetrics,154,mean_accuracy,39.12337662337662
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Gynaecology & Obstetrics,154,all_four_correct,20.12987012987013
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Gynaecology & Obstetrics,154,same_option_consistency,36.36363636363637
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Pharmacology,178,correct_0,43.82022471910113
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Pharmacology,178,mean_accuracy,47.6123595505618
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Pharmacology,178,all_four_correct,29.775280898876403
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Pharmacology,178,same_option_consistency,44.943820224719104
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Social & Preventive Medicine,91,correct_0,28.571428571428573
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Social & Preventive Medicine,91,mean_accuracy,32.69230769230769
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Social & Preventive Medicine,91,all_four_correct,15.384615384615385
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Social & Preventive Medicine,91,same_option_consistency,32.967032967032964
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Pediatrics,133,correct_0,48.1203007518797
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Pediatrics,133,mean_accuracy,42.4812030075188
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Pediatrics,133,all_four_correct,25.56390977443609
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Pediatrics,133,same_option_consistency,40.6015037593985
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,ENT,39,correct_0,56.41025641025641
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,ENT,39,mean_accuracy,39.743589743589745
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,ENT,39,all_four_correct,15.384615384615385
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,ENT,39,same_option_consistency,28.205128205128204
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Surgery,248,correct_0,41.12903225806452
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Surgery,248,mean_accuracy,37.29838709677419
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Surgery,248,all_four_correct,17.741935483870968
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Surgery,248,same_option_consistency,36.29032258064516
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Microbiology,74,correct_0,40.54054054054054
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Microbiology,74,mean_accuracy,36.148648648648646
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Microbiology,74,all_four_correct,22.972972972972972
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Microbiology,74,same_option_consistency,60.810810810810814
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Forensic Medicine,44,correct_0,31.818181818181817
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Forensic Medicine,44,mean_accuracy,28.40909090909091
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Forensic Medicine,44,all_four_correct,11.363636363636363
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Forensic Medicine,44,same_option_consistency,29.545454545454547
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Psychiatry,10,correct_0,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Psychiatry,10,mean_accuracy,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Psychiatry,10,all_four_correct,30.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Psychiatry,10,same_option_consistency,30.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Skin,11,correct_0,54.54545454545455
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Skin,11,mean_accuracy,47.72727272727273
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Skin,11,all_four_correct,27.272727272727273
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Skin,11,same_option_consistency,45.45454545454545
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Orthopaedics,15,correct_0,26.666666666666668
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Orthopaedics,15,mean_accuracy,28.333333333333332
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Orthopaedics,15,all_four_correct,20.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Orthopaedics,15,same_option_consistency,53.333333333333336
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Unknown,2,correct_0,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Unknown,2,mean_accuracy,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Unknown,2,all_four_correct,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/original-order,Unknown,2,same_option_consistency,100.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Medicine,184,correct_0,37.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Medicine,184,mean_accuracy,38.31521739130435
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Medicine,184,all_four_correct,23.91304347826087
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Medicine,184,same_option_consistency,54.34782608695652
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Ophthalmology,43,correct_0,46.51162790697674
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Ophthalmology,43,mean_accuracy,43.604651162790695
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Ophthalmology,43,all_four_correct,30.232558139534884
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Ophthalmology,43,same_option_consistency,55.81395348837209
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Anatomy,143,correct_0,38.46153846153846
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Anatomy,143,mean_accuracy,40.90909090909091
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Anatomy,143,all_four_correct,19.58041958041958
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Anatomy,143,same_option_consistency,43.35664335664335
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Pathology,257,correct_0,44.3579766536965
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Pathology,257,mean_accuracy,42.60700389105058
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Pathology,257,all_four_correct,30.739299610894943
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Pathology,257,same_option_consistency,59.53307392996109
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Physiology,132,correct_0,42.42424242424242
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Physiology,132,mean_accuracy,45.45454545454545
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Physiology,132,all_four_correct,30.303030303030305
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Physiology,132,same_option_consistency,56.81818181818182
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Dental,845,correct_0,35.739644970414204
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Dental,845,mean_accuracy,35.50295857988166
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Dental,845,all_four_correct,16.80473372781065
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Dental,845,same_option_consistency,40.11834319526627
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Radiology,56,correct_0,35.714285714285715
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Radiology,56,mean_accuracy,41.964285714285715
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Radiology,56,all_four_correct,19.642857142857142
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Radiology,56,same_option_consistency,44.642857142857146
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Biochemistry,122,correct_0,48.36065573770492
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Biochemistry,122,mean_accuracy,48.97540983606557
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Biochemistry,122,all_four_correct,35.24590163934426
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Biochemistry,122,same_option_consistency,61.47540983606557
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Anaesthesia,24,correct_0,41.666666666666664
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Anaesthesia,24,mean_accuracy,34.375
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Anaesthesia,24,all_four_correct,20.833333333333332
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Anaesthesia,24,same_option_consistency,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Gynaecology & Obstetrics,154,correct_0,40.90909090909091
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Gynaecology & Obstetrics,154,mean_accuracy,43.18181818181818
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Gynaecology & Obstetrics,154,all_four_correct,25.974025974025974
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Gynaecology & Obstetrics,154,same_option_consistency,42.20779220779221
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Pharmacology,178,correct_0,46.06741573033708
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Pharmacology,178,mean_accuracy,45.646067415730336
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Pharmacology,178,all_four_correct,32.58426966292135
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Pharmacology,178,same_option_consistency,57.30337078651685
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Social & Preventive Medicine,91,correct_0,28.571428571428573
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Social & Preventive Medicine,91,mean_accuracy,31.318681318681318
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Social & Preventive Medicine,91,all_four_correct,15.384615384615385
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Social & Preventive Medicine,91,same_option_consistency,42.857142857142854
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Pediatrics,133,correct_0,37.59398496240601
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Pediatrics,133,mean_accuracy,40.037593984962406
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Pediatrics,133,all_four_correct,28.571428571428573
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Pediatrics,133,same_option_consistency,58.64661654135338
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,ENT,39,correct_0,51.282051282051285
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,ENT,39,mean_accuracy,42.30769230769231
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,ENT,39,all_four_correct,28.205128205128204
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,ENT,39,same_option_consistency,56.41025641025641
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Surgery,248,correct_0,34.274193548387096
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Surgery,248,mean_accuracy,37.600806451612904
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Surgery,248,all_four_correct,22.580645161290324
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Surgery,248,same_option_consistency,52.016129032258064
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Microbiology,74,correct_0,37.83783783783784
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Microbiology,74,mean_accuracy,36.486486486486484
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Microbiology,74,all_four_correct,21.62162162162162
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Microbiology,74,same_option_consistency,56.75675675675676
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Forensic Medicine,44,correct_0,25.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Forensic Medicine,44,mean_accuracy,31.25
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Forensic Medicine,44,all_four_correct,18.181818181818183
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Forensic Medicine,44,same_option_consistency,47.72727272727273
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Psychiatry,10,correct_0,40.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Psychiatry,10,mean_accuracy,42.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Psychiatry,10,all_four_correct,30.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Psychiatry,10,same_option_consistency,60.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Skin,11,correct_0,45.45454545454545
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Skin,11,mean_accuracy,45.45454545454545
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Skin,11,all_four_correct,27.272727272727273
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Skin,11,same_option_consistency,45.45454545454545
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Orthopaedics,15,correct_0,46.666666666666664
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Orthopaedics,15,mean_accuracy,36.666666666666664
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Orthopaedics,15,all_four_correct,20.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Orthopaedics,15,same_option_consistency,60.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Unknown,2,correct_0,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Unknown,2,mean_accuracy,37.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Unknown,2,all_four_correct,0.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-augmentation,Unknown,2,same_option_consistency,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Medicine,184,correct_0,40.21739130434783
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Medicine,184,mean_accuracy,38.17934782608695
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Medicine,184,all_four_correct,26.08695652173913
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Medicine,184,same_option_consistency,53.80434782608695
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Ophthalmology,43,correct_0,51.16279069767442
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Ophthalmology,43,mean_accuracy,52.325581395348834
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Ophthalmology,43,all_four_correct,32.55813953488372
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Ophthalmology,43,same_option_consistency,44.18604651162791
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Anatomy,143,correct_0,36.36363636363637
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Anatomy,143,mean_accuracy,39.33566433566433
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Anatomy,143,all_four_correct,21.678321678321677
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Anatomy,143,same_option_consistency,46.85314685314685
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Pathology,257,correct_0,42.4124513618677
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Pathology,257,mean_accuracy,42.4124513618677
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Pathology,257,all_four_correct,30.35019455252918
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Pathology,257,same_option_consistency,58.75486381322957
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Physiology,132,correct_0,48.484848484848484
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Physiology,132,mean_accuracy,49.81060606060606
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Physiology,132,all_four_correct,38.63636363636363
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Physiology,132,same_option_consistency,64.39393939393939
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Dental,845,correct_0,36.56804733727811
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Dental,845,mean_accuracy,34.82248520710059
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Dental,845,all_four_correct,16.80473372781065
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Dental,845,same_option_consistency,42.84023668639053
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Radiology,56,correct_0,39.285714285714285
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Radiology,56,mean_accuracy,45.089285714285715
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Radiology,56,all_four_correct,30.357142857142858
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Radiology,56,same_option_consistency,55.357142857142854
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Biochemistry,122,correct_0,48.36065573770492
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Biochemistry,122,mean_accuracy,48.77049180327869
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Biochemistry,122,all_four_correct,34.42622950819672
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Biochemistry,122,same_option_consistency,65.57377049180327
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Anaesthesia,24,correct_0,37.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Anaesthesia,24,mean_accuracy,27.083333333333332
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Anaesthesia,24,all_four_correct,8.333333333333334
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Anaesthesia,24,same_option_consistency,37.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Gynaecology & Obstetrics,154,correct_0,44.8051948051948
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Gynaecology & Obstetrics,154,mean_accuracy,43.66883116883117
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Gynaecology & Obstetrics,154,all_four_correct,27.92207792207792
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Gynaecology & Obstetrics,154,same_option_consistency,51.298701298701296
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Pharmacology,178,correct_0,47.752808988764045
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Pharmacology,178,mean_accuracy,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Pharmacology,178,all_four_correct,35.95505617977528
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Pharmacology,178,same_option_consistency,57.86516853932584
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Social & Preventive Medicine,91,correct_0,32.967032967032964
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Social & Preventive Medicine,91,mean_accuracy,32.967032967032964
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Social & Preventive Medicine,91,all_four_correct,17.582417582417584
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Social & Preventive Medicine,91,same_option_consistency,47.252747252747255
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Pediatrics,133,correct_0,39.097744360902254
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Pediatrics,133,mean_accuracy,40.037593984962406
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Pediatrics,133,all_four_correct,27.06766917293233
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Pediatrics,133,same_option_consistency,57.142857142857146
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,ENT,39,correct_0,43.58974358974359
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,ENT,39,mean_accuracy,41.02564102564103
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,ENT,39,all_four_correct,28.205128205128204
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,ENT,39,same_option_consistency,61.53846153846154
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Surgery,248,correct_0,35.483870967741936
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Surgery,248,mean_accuracy,33.46774193548387
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Surgery,248,all_four_correct,15.725806451612904
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Surgery,248,same_option_consistency,46.37096774193548
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Microbiology,74,correct_0,32.432432432432435
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Microbiology,74,mean_accuracy,32.770270270270274
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Microbiology,74,all_four_correct,27.027027027027028
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Microbiology,74,same_option_consistency,70.27027027027027
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Forensic Medicine,44,correct_0,31.818181818181817
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Forensic Medicine,44,mean_accuracy,27.272727272727273
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Forensic Medicine,44,all_four_correct,15.909090909090908
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Forensic Medicine,44,same_option_consistency,45.45454545454545
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Psychiatry,10,correct_0,40.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Psychiatry,10,mean_accuracy,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Psychiatry,10,all_four_correct,30.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Psychiatry,10,same_option_consistency,60.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Skin,11,correct_0,54.54545454545455
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Skin,11,mean_accuracy,38.63636363636363
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Skin,11,all_four_correct,27.272727272727273
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Skin,11,same_option_consistency,36.36363636363637
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Orthopaedics,15,correct_0,20.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Orthopaedics,15,mean_accuracy,25.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Orthopaedics,15,all_four_correct,13.333333333333334
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Orthopaedics,15,same_option_consistency,53.333333333333336
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Unknown,2,correct_0,0.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Unknown,2,mean_accuracy,12.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Unknown,2,all_four_correct,0.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e20-20261215T014105692949Z/shuffle-consistency,Unknown,2,same_option_consistency,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Medicine,184,correct_0,38.04347826086956
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Medicine,184,mean_accuracy,39.40217391304348
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Medicine,184,all_four_correct,21.73913043478261
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Medicine,184,same_option_consistency,41.30434782608695
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Ophthalmology,43,correct_0,60.46511627906977
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Ophthalmology,43,mean_accuracy,46.51162790697674
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Ophthalmology,43,all_four_correct,25.58139534883721
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Ophthalmology,43,same_option_consistency,39.53488372093023
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Anatomy,143,correct_0,43.35664335664335
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Anatomy,143,mean_accuracy,37.76223776223776
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Anatomy,143,all_four_correct,16.083916083916083
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Anatomy,143,same_option_consistency,30.76923076923077
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Pathology,257,correct_0,43.96887159533074
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Pathology,257,mean_accuracy,42.8988326848249
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Pathology,257,all_four_correct,24.90272373540856
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Pathology,257,same_option_consistency,43.190661478599225
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Physiology,132,correct_0,46.21212121212121
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Physiology,132,mean_accuracy,40.71969696969697
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Physiology,132,all_four_correct,25.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Physiology,132,same_option_consistency,46.96969696969697
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Dental,845,correct_0,36.92307692307692
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Dental,845,mean_accuracy,33.40236686390533
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Dental,845,all_four_correct,13.136094674556213
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Dental,845,same_option_consistency,28.994082840236686
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Radiology,56,correct_0,41.07142857142857
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Radiology,56,mean_accuracy,35.714285714285715
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Radiology,56,all_four_correct,12.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Radiology,56,same_option_consistency,37.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Biochemistry,122,correct_0,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Biochemistry,122,mean_accuracy,46.721311475409834
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Biochemistry,122,all_four_correct,25.40983606557377
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Biochemistry,122,same_option_consistency,42.622950819672134
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Anaesthesia,24,correct_0,29.166666666666668
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Anaesthesia,24,mean_accuracy,35.416666666666664
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Anaesthesia,24,all_four_correct,20.833333333333332
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Anaesthesia,24,same_option_consistency,29.166666666666668
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Gynaecology & Obstetrics,154,correct_0,38.96103896103896
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Gynaecology & Obstetrics,154,mean_accuracy,39.12337662337662
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Gynaecology & Obstetrics,154,all_four_correct,20.77922077922078
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Gynaecology & Obstetrics,154,same_option_consistency,35.714285714285715
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Pharmacology,178,correct_0,42.13483146067416
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Pharmacology,178,mean_accuracy,46.48876404494382
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Pharmacology,178,all_four_correct,28.089887640449437
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Pharmacology,178,same_option_consistency,44.38202247191011
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Social & Preventive Medicine,91,correct_0,29.67032967032967
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Social & Preventive Medicine,91,mean_accuracy,32.417582417582416
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Social & Preventive Medicine,91,all_four_correct,15.384615384615385
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Social & Preventive Medicine,91,same_option_consistency,32.967032967032964
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Pediatrics,133,correct_0,48.87218045112782
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Pediatrics,133,mean_accuracy,43.045112781954884
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Pediatrics,133,all_four_correct,27.06766917293233
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Pediatrics,133,same_option_consistency,42.857142857142854
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,ENT,39,correct_0,51.282051282051285
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,ENT,39,mean_accuracy,38.46153846153846
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,ENT,39,all_four_correct,15.384615384615385
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,ENT,39,same_option_consistency,28.205128205128204
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Surgery,248,correct_0,40.32258064516129
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Surgery,248,mean_accuracy,37.19758064516129
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Surgery,248,all_four_correct,17.741935483870968
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Surgery,248,same_option_consistency,35.08064516129032
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Microbiology,74,correct_0,41.891891891891895
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Microbiology,74,mean_accuracy,36.486486486486484
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Microbiology,74,all_four_correct,24.324324324324323
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Microbiology,74,same_option_consistency,63.513513513513516
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Forensic Medicine,44,correct_0,34.09090909090909
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Forensic Medicine,44,mean_accuracy,28.977272727272727
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Forensic Medicine,44,all_four_correct,11.363636363636363
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Forensic Medicine,44,same_option_consistency,29.545454545454547
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Psychiatry,10,correct_0,30.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Psychiatry,10,mean_accuracy,47.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Psychiatry,10,all_four_correct,20.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Psychiatry,10,same_option_consistency,20.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Skin,11,correct_0,54.54545454545455
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Skin,11,mean_accuracy,45.45454545454545
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Skin,11,all_four_correct,27.272727272727273
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Skin,11,same_option_consistency,54.54545454545455
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Orthopaedics,15,correct_0,26.666666666666668
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Orthopaedics,15,mean_accuracy,31.666666666666668
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Orthopaedics,15,all_four_correct,20.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Orthopaedics,15,same_option_consistency,60.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Unknown,2,correct_0,0.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Unknown,2,mean_accuracy,37.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Unknown,2,all_four_correct,0.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/original-order,Unknown,2,same_option_consistency,0.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Medicine,184,correct_0,35.869565217391305
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Medicine,184,mean_accuracy,36.005434782608695
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Medicine,184,all_four_correct,23.369565217391305
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Medicine,184,same_option_consistency,51.630434782608695
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Ophthalmology,43,correct_0,46.51162790697674
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Ophthalmology,43,mean_accuracy,47.674418604651166
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Ophthalmology,43,all_four_correct,30.232558139534884
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Ophthalmology,43,same_option_consistency,44.18604651162791
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Anatomy,143,correct_0,39.16083916083916
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Anatomy,143,mean_accuracy,38.28671328671329
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Anatomy,143,all_four_correct,21.678321678321677
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Anatomy,143,same_option_consistency,41.95804195804196
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Pathology,257,correct_0,42.023346303501945
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Pathology,257,mean_accuracy,43.67704280155642
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Pathology,257,all_four_correct,28.79377431906615
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Pathology,257,same_option_consistency,54.474708171206224
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Physiology,132,correct_0,44.696969696969695
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Physiology,132,mean_accuracy,45.265151515151516
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Physiology,132,all_four_correct,30.303030303030305
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Physiology,132,same_option_consistency,53.03030303030303
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Dental,845,correct_0,34.55621301775148
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Dental,845,mean_accuracy,35.05917159763314
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Dental,845,all_four_correct,15.266272189349113
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Dental,845,same_option_consistency,35.50295857988166
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Radiology,56,correct_0,26.785714285714285
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Radiology,56,mean_accuracy,35.267857142857146
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Radiology,56,all_four_correct,19.642857142857142
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Radiology,56,same_option_consistency,53.57142857142857
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Biochemistry,122,correct_0,48.36065573770492
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Biochemistry,122,mean_accuracy,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Biochemistry,122,all_four_correct,31.9672131147541
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Biochemistry,122,same_option_consistency,54.09836065573771
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Anaesthesia,24,correct_0,37.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Anaesthesia,24,mean_accuracy,37.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Anaesthesia,24,all_four_correct,20.833333333333332
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Anaesthesia,24,same_option_consistency,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Gynaecology & Obstetrics,154,correct_0,40.90909090909091
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Gynaecology & Obstetrics,154,mean_accuracy,42.857142857142854
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Gynaecology & Obstetrics,154,all_four_correct,25.324675324675326
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Gynaecology & Obstetrics,154,same_option_consistency,46.103896103896105
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Pharmacology,178,correct_0,44.943820224719104
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Pharmacology,178,mean_accuracy,47.19101123595506
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Pharmacology,178,all_four_correct,31.46067415730337
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Pharmacology,178,same_option_consistency,51.12359550561798
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Social & Preventive Medicine,91,correct_0,35.16483516483517
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Social & Preventive Medicine,91,mean_accuracy,35.43956043956044
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Social & Preventive Medicine,91,all_four_correct,20.87912087912088
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Social & Preventive Medicine,91,same_option_consistency,42.857142857142854
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Pediatrics,133,correct_0,41.35338345864662
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Pediatrics,133,mean_accuracy,42.4812030075188
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Pediatrics,133,all_four_correct,27.06766917293233
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Pediatrics,133,same_option_consistency,48.1203007518797
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,ENT,39,correct_0,35.8974358974359
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,ENT,39,mean_accuracy,36.53846153846154
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,ENT,39,all_four_correct,23.076923076923077
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,ENT,39,same_option_consistency,51.282051282051285
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Surgery,248,correct_0,38.306451612903224
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Surgery,248,mean_accuracy,36.79435483870968
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Surgery,248,all_four_correct,20.967741935483872
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Surgery,248,same_option_consistency,43.95161290322581
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Microbiology,74,correct_0,37.83783783783784
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Microbiology,74,mean_accuracy,38.851351351351354
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Microbiology,74,all_four_correct,27.027027027027028
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Microbiology,74,same_option_consistency,52.7027027027027
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Forensic Medicine,44,correct_0,38.63636363636363
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Forensic Medicine,44,mean_accuracy,30.113636363636363
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Forensic Medicine,44,all_four_correct,15.909090909090908
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Forensic Medicine,44,same_option_consistency,36.36363636363637
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Psychiatry,10,correct_0,40.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Psychiatry,10,mean_accuracy,35.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Psychiatry,10,all_four_correct,20.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Psychiatry,10,same_option_consistency,60.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Skin,11,correct_0,45.45454545454545
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Skin,11,mean_accuracy,38.63636363636363
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Skin,11,all_four_correct,27.272727272727273
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Skin,11,same_option_consistency,36.36363636363637
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Orthopaedics,15,correct_0,40.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Orthopaedics,15,mean_accuracy,35.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Orthopaedics,15,all_four_correct,20.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Orthopaedics,15,same_option_consistency,46.666666666666664
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Unknown,2,correct_0,0.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Unknown,2,mean_accuracy,12.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Unknown,2,all_four_correct,0.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-augmentation,Unknown,2,same_option_consistency,50.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Medicine,184,correct_0,38.04347826086956
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Medicine,184,mean_accuracy,37.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Medicine,184,all_four_correct,23.91304347826087
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Medicine,184,same_option_consistency,52.17391304347826
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Ophthalmology,43,correct_0,39.53488372093023
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Ophthalmology,43,mean_accuracy,46.51162790697674
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Ophthalmology,43,all_four_correct,30.232558139534884
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Ophthalmology,43,same_option_consistency,53.48837209302326
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Anatomy,143,correct_0,37.06293706293706
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Anatomy,143,mean_accuracy,36.01398601398601
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Anatomy,143,all_four_correct,20.27972027972028
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Anatomy,143,same_option_consistency,47.55244755244755
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Pathology,257,correct_0,43.190661478599225
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Pathology,257,mean_accuracy,42.31517509727627
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Pathology,257,all_four_correct,26.070038910505836
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Pathology,257,same_option_consistency,54.08560311284047
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Physiology,132,correct_0,47.72727272727273
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Physiology,132,mean_accuracy,48.10606060606061
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Physiology,132,all_four_correct,28.78787878787879
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Physiology,132,same_option_consistency,52.27272727272727
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Dental,845,correct_0,36.44970414201183
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Dental,845,mean_accuracy,34.289940828402365
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Dental,845,all_four_correct,16.21301775147929
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Dental,845,same_option_consistency,37.98816568047337
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Radiology,56,correct_0,25.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Radiology,56,mean_accuracy,28.571428571428573
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Radiology,56,all_four_correct,16.071428571428573
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Radiology,56,same_option_consistency,55.357142857142854
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Biochemistry,122,correct_0,45.90163934426229
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Biochemistry,122,mean_accuracy,47.131147540983605
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Biochemistry,122,all_four_correct,30.327868852459016
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Biochemistry,122,same_option_consistency,52.459016393442624
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Anaesthesia,24,correct_0,33.333333333333336
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Anaesthesia,24,mean_accuracy,32.291666666666664
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Anaesthesia,24,all_four_correct,8.333333333333334
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Anaesthesia,24,same_option_consistency,37.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Gynaecology & Obstetrics,154,correct_0,42.20779220779221
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Gynaecology & Obstetrics,154,mean_accuracy,43.506493506493506
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Gynaecology & Obstetrics,154,all_four_correct,25.324675324675326
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Gynaecology & Obstetrics,154,same_option_consistency,45.45454545454545
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Pharmacology,178,correct_0,42.69662921348315
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Pharmacology,178,mean_accuracy,44.943820224719104
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Pharmacology,178,all_four_correct,30.337078651685392
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Pharmacology,178,same_option_consistency,53.37078651685393
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Social & Preventive Medicine,91,correct_0,34.065934065934066
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Social & Preventive Medicine,91,mean_accuracy,35.989010989010985
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Social & Preventive Medicine,91,all_four_correct,18.681318681318682
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Social & Preventive Medicine,91,same_option_consistency,42.857142857142854
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Pediatrics,133,correct_0,38.34586466165413
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Pediatrics,133,mean_accuracy,40.037593984962406
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Pediatrics,133,all_four_correct,26.31578947368421
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Pediatrics,133,same_option_consistency,54.88721804511278
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,ENT,39,correct_0,43.58974358974359
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,ENT,39,mean_accuracy,41.02564102564103
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,ENT,39,all_four_correct,25.641025641025642
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,ENT,39,same_option_consistency,48.717948717948715
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Surgery,248,correct_0,36.693548387096776
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Surgery,248,mean_accuracy,35.685483870967744
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Surgery,248,all_four_correct,20.161290322580644
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Surgery,248,same_option_consistency,45.96774193548387
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Microbiology,74,correct_0,39.189189189189186
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Microbiology,74,mean_accuracy,36.82432432432432
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Microbiology,74,all_four_correct,25.675675675675677
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Microbiology,74,same_option_consistency,60.810810810810814
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Forensic Medicine,44,correct_0,36.36363636363637
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Forensic Medicine,44,mean_accuracy,32.38636363636363
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Forensic Medicine,44,all_four_correct,18.181818181818183
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Forensic Medicine,44,same_option_consistency,45.45454545454545
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Psychiatry,10,correct_0,30.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Psychiatry,10,mean_accuracy,30.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Psychiatry,10,all_four_correct,20.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Psychiatry,10,same_option_consistency,70.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Skin,11,correct_0,54.54545454545455
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Skin,11,mean_accuracy,52.27272727272727
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Skin,11,all_four_correct,36.36363636363637
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Skin,11,same_option_consistency,45.45454545454545
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Orthopaedics,15,correct_0,40.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Orthopaedics,15,mean_accuracy,36.666666666666664
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Orthopaedics,15,all_four_correct,26.666666666666668
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Orthopaedics,15,same_option_consistency,60.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Unknown,2,correct_0,0.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Unknown,2,mean_accuracy,12.5
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Unknown,2,all_four_correct,0.0
+lora_llama32_1b/consistency-ablation-10pct-r8-b32-e5-20261214T223956563764Z/shuffle-consistency,Unknown,2,same_option_consistency,50.0
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Medicine,185,correct_original,56.21621621621622
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Medicine,185,correct_shuffled,49.189189189189186
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Medicine,185,same_option,68.10810810810811
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Ophthalmology,43,correct_original,55.81395348837209
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Ophthalmology,43,correct_shuffled,60.46511627906977
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Ophthalmology,43,same_option,67.44186046511628
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Anatomy,147,correct_original,44.89795918367347
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Anatomy,147,correct_shuffled,37.414965986394556
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Anatomy,147,same_option,56.46258503401361
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Pathology,259,correct_original,51.351351351351354
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Pathology,259,correct_shuffled,48.262548262548265
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Pathology,259,same_option,66.40926640926641
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Physiology,133,correct_original,48.87218045112782
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Physiology,133,correct_shuffled,45.86466165413534
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Physiology,133,same_option,65.41353383458646
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Dental,845,correct_original,37.15976331360947
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Dental,845,correct_shuffled,34.79289940828402
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Dental,845,same_option,53.96449704142012
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Radiology,57,correct_original,45.6140350877193
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Radiology,57,correct_shuffled,45.6140350877193
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Radiology,57,same_option,63.1578947368421
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Biochemistry,122,correct_original,50.0
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Biochemistry,122,correct_shuffled,51.63934426229508
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Biochemistry,122,same_option,74.59016393442623
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Anaesthesia,24,correct_original,45.833333333333336
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Anaesthesia,24,correct_shuffled,45.833333333333336
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Anaesthesia,24,same_option,62.5
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Gynaecology & Obstetrics,154,correct_original,51.94805194805195
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Gynaecology & Obstetrics,154,correct_shuffled,51.298701298701296
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Gynaecology & Obstetrics,154,same_option,66.88311688311688
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Pharmacology,179,correct_original,52.513966480446925
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Pharmacology,179,correct_shuffled,52.513966480446925
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Pharmacology,179,same_option,70.94972067039106
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Social & Preventive Medicine,91,correct_original,32.967032967032964
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Social & Preventive Medicine,91,correct_shuffled,34.065934065934066
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Social & Preventive Medicine,91,same_option,64.83516483516483
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Pediatrics,133,correct_original,53.38345864661654
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Pediatrics,133,correct_shuffled,47.36842105263158
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Pediatrics,133,same_option,72.18045112781955
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,ENT,39,correct_original,66.66666666666667
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,ENT,39,correct_shuffled,58.97435897435897
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,ENT,39,same_option,56.41025641025641
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Surgery,249,correct_original,45.381526104417674
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Surgery,249,correct_shuffled,43.77510040160642
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Surgery,249,same_option,53.81526104417671
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Microbiology,74,correct_original,47.2972972972973
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Microbiology,74,correct_shuffled,43.24324324324324
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Microbiology,74,same_option,71.62162162162163
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Forensic Medicine,44,correct_original,50.0
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Forensic Medicine,44,correct_shuffled,36.36363636363637
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Forensic Medicine,44,same_option,52.27272727272727
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Psychiatry,10,correct_original,10.0
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Psychiatry,10,correct_shuffled,20.0
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Psychiatry,10,same_option,80.0
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Skin,11,correct_original,36.36363636363637
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Skin,11,correct_shuffled,18.181818181818183
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Skin,11,same_option,72.72727272727273
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Orthopaedics,15,correct_original,26.666666666666668
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Orthopaedics,15,correct_shuffled,46.666666666666664
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Orthopaedics,15,same_option,60.0
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Unknown,2,correct_original,0.0
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Unknown,2,correct_shuffled,0.0
+lora_llama32_1b/rank-sweep-100pct-b16-e20-p2-20261211T003539540898Z/training-rank-16,Unknown,2,same_option,100.0
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Medicine,185,correct_original,50.270270270270274
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Medicine,185,correct_shuffled,47.567567567567565
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Medicine,185,same_option,69.72972972972973
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Ophthalmology,43,correct_original,51.16279069767442
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Ophthalmology,43,correct_shuffled,65.11627906976744
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Ophthalmology,43,same_option,67.44186046511628
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Anatomy,147,correct_original,40.816326530612244
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Anatomy,147,correct_shuffled,40.816326530612244
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Anatomy,147,same_option,61.224489795918366
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Pathology,259,correct_original,49.42084942084942
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Pathology,259,correct_shuffled,43.24324324324324
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Pathology,259,same_option,67.95366795366796
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Physiology,133,correct_original,55.6390977443609
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Physiology,133,correct_shuffled,49.62406015037594
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Physiology,133,same_option,73.6842105263158
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Dental,845,correct_original,38.57988165680474
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Dental,845,correct_shuffled,34.55621301775148
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Dental,845,same_option,57.0414201183432
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Radiology,57,correct_original,43.85964912280702
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Radiology,57,correct_shuffled,47.36842105263158
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Radiology,57,same_option,56.14035087719298
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Biochemistry,122,correct_original,55.73770491803279
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Biochemistry,122,correct_shuffled,57.377049180327866
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Biochemistry,122,same_option,72.95081967213115
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Anaesthesia,24,correct_original,37.5
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Anaesthesia,24,correct_shuffled,37.5
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Anaesthesia,24,same_option,33.333333333333336
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Gynaecology & Obstetrics,154,correct_original,48.701298701298704
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Gynaecology & Obstetrics,154,correct_shuffled,47.4025974025974
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Gynaecology & Obstetrics,154,same_option,68.83116883116882
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Pharmacology,179,correct_original,56.42458100558659
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Pharmacology,179,correct_shuffled,51.39664804469274
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Pharmacology,179,same_option,75.97765363128492
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Social & Preventive Medicine,91,correct_original,32.967032967032964
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Social & Preventive Medicine,91,correct_shuffled,41.75824175824176
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Social & Preventive Medicine,91,same_option,65.93406593406593
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Pediatrics,133,correct_original,52.63157894736842
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Pediatrics,133,correct_shuffled,50.37593984962406
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Pediatrics,133,same_option,72.18045112781955
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,ENT,39,correct_original,51.282051282051285
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,ENT,39,correct_shuffled,48.717948717948715
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,ENT,39,same_option,76.92307692307692
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Surgery,249,correct_original,43.77510040160642
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Surgery,249,correct_shuffled,42.971887550200805
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Surgery,249,same_option,61.44578313253012
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Microbiology,74,correct_original,41.891891891891895
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Microbiology,74,correct_shuffled,37.83783783783784
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Microbiology,74,same_option,75.67567567567568
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Forensic Medicine,44,correct_original,31.818181818181817
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Forensic Medicine,44,correct_shuffled,31.818181818181817
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Forensic Medicine,44,same_option,61.36363636363637
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Psychiatry,10,correct_original,50.0
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Psychiatry,10,correct_shuffled,50.0
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Psychiatry,10,same_option,60.0
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Skin,11,correct_original,45.45454545454545
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Skin,11,correct_shuffled,36.36363636363637
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Skin,11,same_option,63.63636363636363
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Orthopaedics,15,correct_original,40.0
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Orthopaedics,15,correct_shuffled,46.666666666666664
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Orthopaedics,15,same_option,73.33333333333333
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Unknown,2,correct_original,0.0
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Unknown,2,correct_shuffled,0.0
+lora_llama32_1b/rank-sweep-100pct-b16-e5-20261210T175432340208Z/training-rank-16,Unknown,2,same_option,100.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Medicine,185,correct_original,39.45945945945946
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Medicine,185,correct_shuffled,37.83783783783784
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Medicine,185,same_option,64.32432432432432
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Ophthalmology,43,correct_original,51.16279069767442
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Ophthalmology,43,correct_shuffled,48.83720930232558
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Ophthalmology,43,same_option,76.74418604651163
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Anatomy,147,correct_original,40.136054421768705
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Anatomy,147,correct_shuffled,39.45578231292517
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Anatomy,147,same_option,62.585034013605444
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Pathology,259,correct_original,49.80694980694981
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Pathology,259,correct_shuffled,46.33204633204633
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Pathology,259,same_option,63.32046332046332
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Physiology,133,correct_original,46.61654135338346
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Physiology,133,correct_shuffled,42.10526315789474
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Physiology,133,same_option,66.9172932330827
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Dental,845,correct_original,38.81656804733728
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Dental,845,correct_shuffled,36.44970414201183
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Dental,845,same_option,55.38461538461539
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Radiology,57,correct_original,40.35087719298246
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Radiology,57,correct_shuffled,36.8421052631579
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Radiology,57,same_option,64.91228070175438
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Biochemistry,122,correct_original,56.557377049180324
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Biochemistry,122,correct_shuffled,54.09836065573771
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Biochemistry,122,same_option,74.59016393442623
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Anaesthesia,24,correct_original,41.666666666666664
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Anaesthesia,24,correct_shuffled,37.5
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Anaesthesia,24,same_option,66.66666666666667
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Gynaecology & Obstetrics,154,correct_original,44.15584415584416
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Gynaecology & Obstetrics,154,correct_shuffled,42.857142857142854
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Gynaecology & Obstetrics,154,same_option,58.44155844155844
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Pharmacology,179,correct_original,48.04469273743017
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Pharmacology,179,correct_shuffled,44.134078212290504
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Pharmacology,179,same_option,69.27374301675978
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Social & Preventive Medicine,91,correct_original,21.978021978021978
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Social & Preventive Medicine,91,correct_shuffled,35.16483516483517
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Social & Preventive Medicine,91,same_option,54.94505494505494
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Pediatrics,133,correct_original,44.3609022556391
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Pediatrics,133,correct_shuffled,39.849624060150376
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Pediatrics,133,same_option,66.9172932330827
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,ENT,39,correct_original,38.46153846153846
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,ENT,39,correct_shuffled,30.76923076923077
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,ENT,39,same_option,66.66666666666667
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Surgery,249,correct_original,42.971887550200805
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Surgery,249,correct_shuffled,40.562248995983936
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Surgery,249,same_option,63.855421686746986
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Microbiology,74,correct_original,45.945945945945944
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Microbiology,74,correct_shuffled,43.24324324324324
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Microbiology,74,same_option,70.27027027027027
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Forensic Medicine,44,correct_original,31.818181818181817
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Forensic Medicine,44,correct_shuffled,38.63636363636363
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Forensic Medicine,44,same_option,59.09090909090909
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Psychiatry,10,correct_original,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Psychiatry,10,correct_shuffled,70.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Psychiatry,10,same_option,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Skin,11,correct_original,18.181818181818183
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Skin,11,correct_shuffled,54.54545454545455
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Skin,11,same_option,54.54545454545455
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Orthopaedics,15,correct_original,26.666666666666668
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Orthopaedics,15,correct_shuffled,33.333333333333336
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Orthopaedics,15,same_option,60.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Unknown,2,correct_original,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Unknown,2,correct_shuffled,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-100pct,Unknown,2,same_option,100.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Medicine,185,correct_original,40.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Medicine,185,correct_shuffled,42.16216216216216
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Medicine,185,same_option,55.13513513513514
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Ophthalmology,43,correct_original,41.86046511627907
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Ophthalmology,43,correct_shuffled,41.86046511627907
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Ophthalmology,43,same_option,58.13953488372093
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Anatomy,147,correct_original,34.69387755102041
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Anatomy,147,correct_shuffled,25.85034013605442
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Anatomy,147,same_option,43.53741496598639
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Pathology,259,correct_original,41.6988416988417
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Pathology,259,correct_shuffled,45.173745173745175
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Pathology,259,same_option,60.61776061776062
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Physiology,133,correct_original,42.857142857142854
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Physiology,133,correct_shuffled,42.10526315789474
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Physiology,133,same_option,54.88721804511278
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Dental,845,correct_original,38.57988165680474
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Dental,845,correct_shuffled,33.49112426035503
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Dental,845,same_option,46.86390532544379
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Radiology,57,correct_original,35.08771929824562
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Radiology,57,correct_shuffled,36.8421052631579
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Radiology,57,same_option,49.12280701754386
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Biochemistry,122,correct_original,44.26229508196721
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Biochemistry,122,correct_shuffled,47.540983606557376
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Biochemistry,122,same_option,61.47540983606557
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Anaesthesia,24,correct_original,41.666666666666664
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Anaesthesia,24,correct_shuffled,37.5
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Anaesthesia,24,same_option,54.166666666666664
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Gynaecology & Obstetrics,154,correct_original,40.25974025974026
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Gynaecology & Obstetrics,154,correct_shuffled,38.96103896103896
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Gynaecology & Obstetrics,154,same_option,55.84415584415584
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Pharmacology,179,correct_original,39.66480446927374
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Pharmacology,179,correct_shuffled,36.87150837988827
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Pharmacology,179,same_option,53.072625698324025
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Social & Preventive Medicine,91,correct_original,32.967032967032964
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Social & Preventive Medicine,91,correct_shuffled,35.16483516483517
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Social & Preventive Medicine,91,same_option,49.45054945054945
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Pediatrics,133,correct_original,44.3609022556391
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Pediatrics,133,correct_shuffled,37.59398496240601
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Pediatrics,133,same_option,59.3984962406015
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,ENT,39,correct_original,46.15384615384615
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,ENT,39,correct_shuffled,35.8974358974359
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,ENT,39,same_option,64.1025641025641
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Surgery,249,correct_original,42.971887550200805
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Surgery,249,correct_shuffled,35.7429718875502
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Surgery,249,same_option,49.397590361445786
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Microbiology,74,correct_original,44.5945945945946
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Microbiology,74,correct_shuffled,37.83783783783784
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Microbiology,74,same_option,72.97297297297297
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Forensic Medicine,44,correct_original,38.63636363636363
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Forensic Medicine,44,correct_shuffled,27.272727272727273
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Forensic Medicine,44,same_option,61.36363636363637
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Psychiatry,10,correct_original,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Psychiatry,10,correct_shuffled,40.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Psychiatry,10,same_option,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Skin,11,correct_original,45.45454545454545
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Skin,11,correct_shuffled,36.36363636363637
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Skin,11,same_option,54.54545454545455
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Orthopaedics,15,correct_original,33.333333333333336
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Orthopaedics,15,correct_shuffled,46.666666666666664
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Orthopaedics,15,same_option,66.66666666666667
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Unknown,2,correct_original,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Unknown,2,correct_shuffled,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-10pct,Unknown,2,same_option,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Medicine,185,correct_original,42.16216216216216
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Medicine,185,correct_shuffled,39.45945945945946
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Medicine,185,same_option,58.37837837837838
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Ophthalmology,43,correct_original,44.18604651162791
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Ophthalmology,43,correct_shuffled,46.51162790697674
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Ophthalmology,43,same_option,67.44186046511628
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Anatomy,147,correct_original,39.45578231292517
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Anatomy,147,correct_shuffled,38.095238095238095
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Anatomy,147,same_option,54.42176870748299
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Pathology,259,correct_original,47.49034749034749
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Pathology,259,correct_shuffled,43.62934362934363
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Pathology,259,same_option,69.4980694980695
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Physiology,133,correct_original,41.35338345864662
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Physiology,133,correct_shuffled,40.6015037593985
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Physiology,133,same_option,58.64661654135338
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Dental,845,correct_original,37.8698224852071
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Dental,845,correct_shuffled,34.67455621301775
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Dental,845,same_option,54.67455621301775
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Radiology,57,correct_original,38.59649122807018
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Radiology,57,correct_shuffled,26.31578947368421
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Radiology,57,same_option,61.40350877192982
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Biochemistry,122,correct_original,45.08196721311475
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Biochemistry,122,correct_shuffled,45.90163934426229
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Biochemistry,122,same_option,65.57377049180327
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Anaesthesia,24,correct_original,37.5
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Anaesthesia,24,correct_shuffled,37.5
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Anaesthesia,24,same_option,66.66666666666667
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Gynaecology & Obstetrics,154,correct_original,38.311688311688314
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Gynaecology & Obstetrics,154,correct_shuffled,34.41558441558441
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Gynaecology & Obstetrics,154,same_option,59.74025974025974
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Pharmacology,179,correct_original,45.81005586592179
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Pharmacology,179,correct_shuffled,43.01675977653631
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Pharmacology,179,same_option,56.98324022346369
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Social & Preventive Medicine,91,correct_original,36.26373626373626
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Social & Preventive Medicine,91,correct_shuffled,31.86813186813187
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Social & Preventive Medicine,91,same_option,61.53846153846154
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Pediatrics,133,correct_original,41.35338345864662
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Pediatrics,133,correct_shuffled,38.34586466165413
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Pediatrics,133,same_option,73.6842105263158
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,ENT,39,correct_original,38.46153846153846
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,ENT,39,correct_shuffled,30.76923076923077
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,ENT,39,same_option,58.97435897435897
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Surgery,249,correct_original,41.76706827309237
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Surgery,249,correct_shuffled,37.34939759036145
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Surgery,249,same_option,60.24096385542169
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Microbiology,74,correct_original,43.24324324324324
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Microbiology,74,correct_shuffled,35.13513513513514
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Microbiology,74,same_option,60.810810810810814
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Forensic Medicine,44,correct_original,36.36363636363637
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Forensic Medicine,44,correct_shuffled,29.545454545454547
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Forensic Medicine,44,same_option,61.36363636363637
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Psychiatry,10,correct_original,70.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Psychiatry,10,correct_shuffled,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Psychiatry,10,same_option,30.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Skin,11,correct_original,27.272727272727273
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Skin,11,correct_shuffled,36.36363636363637
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Skin,11,same_option,72.72727272727273
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Orthopaedics,15,correct_original,13.333333333333334
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Orthopaedics,15,correct_shuffled,33.333333333333336
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Orthopaedics,15,same_option,53.333333333333336
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Unknown,2,correct_original,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Unknown,2,correct_shuffled,0.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-25pct,Unknown,2,same_option,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Medicine,185,correct_original,42.16216216216216
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Medicine,185,correct_shuffled,39.45945945945946
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Medicine,185,same_option,65.94594594594595
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Ophthalmology,43,correct_original,46.51162790697674
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Ophthalmology,43,correct_shuffled,44.18604651162791
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Ophthalmology,43,same_option,60.46511627906977
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Anatomy,147,correct_original,40.136054421768705
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Anatomy,147,correct_shuffled,34.69387755102041
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Anatomy,147,same_option,46.25850340136054
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Pathology,259,correct_original,42.47104247104247
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Pathology,259,correct_shuffled,39.38223938223938
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Pathology,259,same_option,61.77606177606177
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Physiology,133,correct_original,41.35338345864662
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Physiology,133,correct_shuffled,42.857142857142854
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Physiology,133,same_option,60.150375939849624
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Dental,845,correct_original,39.053254437869825
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Dental,845,correct_shuffled,33.01775147928994
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Dental,845,same_option,51.71597633136095
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Radiology,57,correct_original,33.333333333333336
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Radiology,57,correct_shuffled,33.333333333333336
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Radiology,57,same_option,56.14035087719298
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Biochemistry,122,correct_original,46.721311475409834
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Biochemistry,122,correct_shuffled,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Biochemistry,122,same_option,66.39344262295081
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Anaesthesia,24,correct_original,25.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Anaesthesia,24,correct_shuffled,20.833333333333332
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Anaesthesia,24,same_option,75.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Gynaecology & Obstetrics,154,correct_original,41.55844155844156
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Gynaecology & Obstetrics,154,correct_shuffled,40.90909090909091
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Gynaecology & Obstetrics,154,same_option,58.44155844155844
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Pharmacology,179,correct_original,43.57541899441341
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Pharmacology,179,correct_shuffled,44.6927374301676
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Pharmacology,179,same_option,65.36312849162012
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Social & Preventive Medicine,91,correct_original,37.362637362637365
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Social & Preventive Medicine,91,correct_shuffled,30.76923076923077
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Social & Preventive Medicine,91,same_option,60.43956043956044
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Pediatrics,133,correct_original,48.1203007518797
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Pediatrics,133,correct_shuffled,47.36842105263158
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Pediatrics,133,same_option,60.902255639097746
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,ENT,39,correct_original,41.02564102564103
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,ENT,39,correct_shuffled,28.205128205128204
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,ENT,39,same_option,48.717948717948715
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Surgery,249,correct_original,41.36546184738956
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Surgery,249,correct_shuffled,40.16064257028113
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Surgery,249,same_option,64.65863453815261
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Microbiology,74,correct_original,45.945945945945944
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Microbiology,74,correct_shuffled,37.83783783783784
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Microbiology,74,same_option,74.32432432432432
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Forensic Medicine,44,correct_original,34.09090909090909
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Forensic Medicine,44,correct_shuffled,27.272727272727273
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Forensic Medicine,44,same_option,63.63636363636363
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Psychiatry,10,correct_original,20.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Psychiatry,10,correct_shuffled,40.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Psychiatry,10,same_option,70.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Skin,11,correct_original,45.45454545454545
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Skin,11,correct_shuffled,36.36363636363637
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Skin,11,same_option,72.72727272727273
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Orthopaedics,15,correct_original,6.666666666666667
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Orthopaedics,15,correct_shuffled,33.333333333333336
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Orthopaedics,15,same_option,60.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Unknown,2,correct_original,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Unknown,2,correct_shuffled,50.0
+lora_llama32_1b/training-size-sweep-r8-20261209T025529192310Z/training-size-50pct,Unknown,2,same_option,100.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Medicine,185,correct_original,50.810810810810814
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Medicine,185,correct_shuffled,49.729729729729726
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Medicine,185,same_option,65.94594594594595
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Ophthalmology,43,correct_original,44.18604651162791
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Ophthalmology,43,correct_shuffled,51.16279069767442
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Ophthalmology,43,same_option,55.81395348837209
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Anatomy,147,correct_original,44.21768707482993
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Anatomy,147,correct_shuffled,40.816326530612244
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Anatomy,147,same_option,63.945578231292515
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Pathology,259,correct_original,47.87644787644788
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Pathology,259,correct_shuffled,48.648648648648646
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Pathology,259,same_option,64.86486486486487
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Physiology,133,correct_original,46.61654135338346
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Physiology,133,correct_shuffled,49.62406015037594
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Physiology,133,same_option,67.66917293233082
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Dental,845,correct_original,38.93491124260355
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Dental,845,correct_shuffled,32.662721893491124
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Dental,845,same_option,54.082840236686394
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Radiology,57,correct_original,40.35087719298246
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Radiology,57,correct_shuffled,38.59649122807018
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Radiology,57,same_option,56.14035087719298
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Biochemistry,122,correct_original,57.377049180327866
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Biochemistry,122,correct_shuffled,58.19672131147541
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Biochemistry,122,same_option,66.39344262295081
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Anaesthesia,24,correct_original,37.5
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Anaesthesia,24,correct_shuffled,33.333333333333336
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Anaesthesia,24,same_option,70.83333333333333
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Gynaecology & Obstetrics,154,correct_original,46.103896103896105
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Gynaecology & Obstetrics,154,correct_shuffled,44.8051948051948
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Gynaecology & Obstetrics,154,same_option,60.38961038961039
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Pharmacology,179,correct_original,61.452513966480446
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Pharmacology,179,correct_shuffled,58.659217877094974
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Pharmacology,179,same_option,68.71508379888269
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Social & Preventive Medicine,91,correct_original,40.65934065934066
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Social & Preventive Medicine,91,correct_shuffled,32.967032967032964
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Social & Preventive Medicine,91,same_option,52.747252747252745
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Pediatrics,133,correct_original,51.12781954887218
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Pediatrics,133,correct_shuffled,49.62406015037594
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Pediatrics,133,same_option,67.66917293233082
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,ENT,39,correct_original,46.15384615384615
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,ENT,39,correct_shuffled,43.58974358974359
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,ENT,39,same_option,51.282051282051285
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Surgery,249,correct_original,48.99598393574297
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Surgery,249,correct_shuffled,48.59437751004016
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Surgery,249,same_option,59.036144578313255
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Microbiology,74,correct_original,43.24324324324324
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Microbiology,74,correct_shuffled,36.486486486486484
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Microbiology,74,same_option,71.62162162162163
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Forensic Medicine,44,correct_original,36.36363636363637
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Forensic Medicine,44,correct_shuffled,34.09090909090909
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Forensic Medicine,44,same_option,59.09090909090909
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Psychiatry,10,correct_original,30.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Psychiatry,10,correct_shuffled,30.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Psychiatry,10,same_option,20.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Skin,11,correct_original,54.54545454545455
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Skin,11,correct_shuffled,45.45454545454545
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Skin,11,same_option,81.81818181818181
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Orthopaedics,15,correct_original,46.666666666666664
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Orthopaedics,15,correct_shuffled,60.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Orthopaedics,15,same_option,66.66666666666667
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Unknown,2,correct_original,0.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Unknown,2,correct_shuffled,0.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-100pct,Unknown,2,same_option,100.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Medicine,185,correct_original,38.91891891891892
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Medicine,185,correct_shuffled,37.83783783783784
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Medicine,185,same_option,64.86486486486487
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Ophthalmology,43,correct_original,39.53488372093023
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Ophthalmology,43,correct_shuffled,58.13953488372093
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Ophthalmology,43,same_option,65.11627906976744
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Anatomy,147,correct_original,37.414965986394556
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Anatomy,147,correct_shuffled,35.374149659863946
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Anatomy,147,same_option,50.34013605442177
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Pathology,259,correct_original,42.857142857142854
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Pathology,259,correct_shuffled,37.83783783783784
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Pathology,259,same_option,60.61776061776062
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Physiology,133,correct_original,43.609022556390975
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Physiology,133,correct_shuffled,38.34586466165413
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Physiology,133,same_option,66.16541353383458
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Dental,845,correct_original,37.0414201183432
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Dental,845,correct_shuffled,33.96449704142012
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Dental,845,same_option,54.67455621301775
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Radiology,57,correct_original,40.35087719298246
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Radiology,57,correct_shuffled,31.57894736842105
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Radiology,57,same_option,63.1578947368421
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Biochemistry,122,correct_original,48.36065573770492
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Biochemistry,122,correct_shuffled,50.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Biochemistry,122,same_option,60.65573770491803
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Anaesthesia,24,correct_original,37.5
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Anaesthesia,24,correct_shuffled,33.333333333333336
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Anaesthesia,24,same_option,79.16666666666667
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Gynaecology & Obstetrics,154,correct_original,43.506493506493506
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Gynaecology & Obstetrics,154,correct_shuffled,40.25974025974026
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Gynaecology & Obstetrics,154,same_option,61.688311688311686
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Pharmacology,179,correct_original,45.81005586592179
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Pharmacology,179,correct_shuffled,40.78212290502793
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Pharmacology,179,same_option,60.89385474860335
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Social & Preventive Medicine,91,correct_original,29.67032967032967
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Social & Preventive Medicine,91,correct_shuffled,31.86813186813187
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Social & Preventive Medicine,91,same_option,62.637362637362635
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Pediatrics,133,correct_original,46.61654135338346
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Pediatrics,133,correct_shuffled,45.11278195488722
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Pediatrics,133,same_option,69.92481203007519
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,ENT,39,correct_original,41.02564102564103
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,ENT,39,correct_shuffled,35.8974358974359
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,ENT,39,same_option,61.53846153846154
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Surgery,249,correct_original,39.75903614457831
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Surgery,249,correct_shuffled,37.75100401606426
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Surgery,249,same_option,60.6425702811245
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Microbiology,74,correct_original,29.72972972972973
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Microbiology,74,correct_shuffled,32.432432432432435
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Microbiology,74,same_option,68.91891891891892
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Forensic Medicine,44,correct_original,29.545454545454547
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Forensic Medicine,44,correct_shuffled,18.181818181818183
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Forensic Medicine,44,same_option,61.36363636363637
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Psychiatry,10,correct_original,50.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Psychiatry,10,correct_shuffled,30.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Psychiatry,10,same_option,70.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Skin,11,correct_original,54.54545454545455
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Skin,11,correct_shuffled,36.36363636363637
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Skin,11,same_option,45.45454545454545
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Orthopaedics,15,correct_original,20.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Orthopaedics,15,correct_shuffled,33.333333333333336
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Orthopaedics,15,same_option,46.666666666666664
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Unknown,2,correct_original,50.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Unknown,2,correct_shuffled,50.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-10pct,Unknown,2,same_option,50.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Medicine,185,correct_original,41.08108108108108
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Medicine,185,correct_shuffled,42.16216216216216
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Medicine,185,same_option,64.86486486486487
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Ophthalmology,43,correct_original,53.48837209302326
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Ophthalmology,43,correct_shuffled,48.83720930232558
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Ophthalmology,43,same_option,60.46511627906977
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Anatomy,147,correct_original,33.333333333333336
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Anatomy,147,correct_shuffled,38.095238095238095
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Anatomy,147,same_option,56.46258503401361
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Pathology,259,correct_original,44.4015444015444
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Pathology,259,correct_shuffled,42.857142857142854
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Pathology,259,same_option,64.86486486486487
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Physiology,133,correct_original,47.36842105263158
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Physiology,133,correct_shuffled,45.86466165413534
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Physiology,133,same_option,63.1578947368421
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Dental,845,correct_original,35.857988165680474
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Dental,845,correct_shuffled,32.662721893491124
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Dental,845,same_option,51.95266272189349
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Radiology,57,correct_original,35.08771929824562
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Radiology,57,correct_shuffled,42.10526315789474
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Radiology,57,same_option,57.89473684210526
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Biochemistry,122,correct_original,49.18032786885246
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Biochemistry,122,correct_shuffled,49.18032786885246
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Biochemistry,122,same_option,73.77049180327869
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Anaesthesia,24,correct_original,29.166666666666668
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Anaesthesia,24,correct_shuffled,37.5
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Anaesthesia,24,same_option,50.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Gynaecology & Obstetrics,154,correct_original,40.90909090909091
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Gynaecology & Obstetrics,154,correct_shuffled,47.4025974025974
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Gynaecology & Obstetrics,154,same_option,58.44155844155844
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Pharmacology,179,correct_original,51.39664804469274
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Pharmacology,179,correct_shuffled,51.39664804469274
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Pharmacology,179,same_option,65.36312849162012
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Social & Preventive Medicine,91,correct_original,27.47252747252747
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Social & Preventive Medicine,91,correct_shuffled,27.47252747252747
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Social & Preventive Medicine,91,same_option,64.83516483516483
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Pediatrics,133,correct_original,44.3609022556391
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Pediatrics,133,correct_shuffled,42.857142857142854
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Pediatrics,133,same_option,63.1578947368421
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,ENT,39,correct_original,38.46153846153846
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,ENT,39,correct_shuffled,43.58974358974359
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,ENT,39,same_option,61.53846153846154
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Surgery,249,correct_original,40.963855421686745
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Surgery,249,correct_shuffled,40.562248995983936
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Surgery,249,same_option,61.44578313253012
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Microbiology,74,correct_original,47.2972972972973
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Microbiology,74,correct_shuffled,43.24324324324324
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Microbiology,74,same_option,68.91891891891892
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Forensic Medicine,44,correct_original,36.36363636363637
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Forensic Medicine,44,correct_shuffled,38.63636363636363
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Forensic Medicine,44,same_option,61.36363636363637
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Psychiatry,10,correct_original,40.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Psychiatry,10,correct_shuffled,40.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Psychiatry,10,same_option,90.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Skin,11,correct_original,45.45454545454545
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Skin,11,correct_shuffled,45.45454545454545
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Skin,11,same_option,54.54545454545455
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Orthopaedics,15,correct_original,26.666666666666668
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Orthopaedics,15,correct_shuffled,33.333333333333336
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Orthopaedics,15,same_option,73.33333333333333
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Unknown,2,correct_original,0.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Unknown,2,correct_shuffled,0.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-25pct,Unknown,2,same_option,50.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Medicine,185,correct_original,45.945945945945944
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Medicine,185,correct_shuffled,40.54054054054054
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Medicine,185,same_option,66.48648648648648
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Ophthalmology,43,correct_original,60.46511627906977
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Ophthalmology,43,correct_shuffled,55.81395348837209
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Ophthalmology,43,same_option,72.09302325581395
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Anatomy,147,correct_original,40.816326530612244
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Anatomy,147,correct_shuffled,34.69387755102041
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Anatomy,147,same_option,61.224489795918366
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Pathology,259,correct_original,50.57915057915058
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Pathology,259,correct_shuffled,41.31274131274131
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Pathology,259,same_option,63.32046332046332
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Physiology,133,correct_original,53.38345864661654
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Physiology,133,correct_shuffled,48.1203007518797
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Physiology,133,same_option,63.1578947368421
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Dental,845,correct_original,33.96449704142012
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Dental,845,correct_shuffled,32.30769230769231
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Dental,845,same_option,55.14792899408284
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Radiology,57,correct_original,36.8421052631579
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Radiology,57,correct_shuffled,45.6140350877193
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Radiology,57,same_option,52.63157894736842
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Biochemistry,122,correct_original,50.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Biochemistry,122,correct_shuffled,54.91803278688525
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Biochemistry,122,same_option,76.22950819672131
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Anaesthesia,24,correct_original,45.833333333333336
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Anaesthesia,24,correct_shuffled,41.666666666666664
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Anaesthesia,24,same_option,70.83333333333333
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Gynaecology & Obstetrics,154,correct_original,44.8051948051948
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Gynaecology & Obstetrics,154,correct_shuffled,46.103896103896105
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Gynaecology & Obstetrics,154,same_option,62.33766233766234
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Pharmacology,179,correct_original,49.16201117318436
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Pharmacology,179,correct_shuffled,49.16201117318436
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Pharmacology,179,same_option,73.18435754189944
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Social & Preventive Medicine,91,correct_original,32.967032967032964
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Social & Preventive Medicine,91,correct_shuffled,31.86813186813187
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Social & Preventive Medicine,91,same_option,60.43956043956044
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Pediatrics,133,correct_original,47.36842105263158
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Pediatrics,133,correct_shuffled,45.11278195488722
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Pediatrics,133,same_option,65.41353383458646
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,ENT,39,correct_original,41.02564102564103
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,ENT,39,correct_shuffled,43.58974358974359
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,ENT,39,same_option,51.282051282051285
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Surgery,249,correct_original,41.36546184738956
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Surgery,249,correct_shuffled,38.95582329317269
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Surgery,249,same_option,62.65060240963855
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Microbiology,74,correct_original,50.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Microbiology,74,correct_shuffled,45.945945945945944
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Microbiology,74,same_option,75.67567567567568
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Forensic Medicine,44,correct_original,52.27272727272727
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Forensic Medicine,44,correct_shuffled,40.90909090909091
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Forensic Medicine,44,same_option,59.09090909090909
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Psychiatry,10,correct_original,30.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Psychiatry,10,correct_shuffled,40.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Psychiatry,10,same_option,70.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Skin,11,correct_original,54.54545454545455
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Skin,11,correct_shuffled,54.54545454545455
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Skin,11,same_option,72.72727272727273
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Orthopaedics,15,correct_original,46.666666666666664
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Orthopaedics,15,correct_shuffled,40.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Orthopaedics,15,same_option,46.666666666666664
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Unknown,2,correct_original,50.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Unknown,2,correct_shuffled,100.0
+lora_llama32_1b/training-size-sweep-r8-b32-e20-20261214T153052354058Z/training-size-50pct,Unknown,2,same_option,50.0
